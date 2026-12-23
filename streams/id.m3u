@@ -2,16 +2,16 @@
 #EXTINF:-1 tvg-id="RCTI" tvg-name="RCTI" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png" group-title="TV Nasional", RCTI
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
-https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798027189~hmac=1d0aba9a1e76de722fcccee4dbf51f1e60fcc939c9c7a043bf2de6c639621da2
+https://poclive.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1798050803~hmac=961c654ae733fdfae457c72604113f79b2afa77266ff19b14dd54e241b38a445
 #EXTINF:-1 tvg-id="MNCTV" tvg-name="MNCTV" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png" group-title="TV Nasional", MNCTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
-https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798027189~hmac=6eeacb0941802d64e158b594953ea2f845b285ede1508015fd4fb864a3744051
+https://poclive.rctiplus.id/mnctv-sdi.m3u8?hdnts=exp=1798050804~hmac=a825f9341d3553992f0e0844584bc66394f72621d0598517919ae0393fdc1990
 #EXTINF:-1 tvg-id="GTV" tvg-name="GTV" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png" group-title="TV Nasional", GTV
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
-https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798027189~hmac=b7c23b2bd6e71e4936aec3734ca545fef3c768c90fd7fa29547c32368050ad17
+https://poclive.rctiplus.id/gtv-sdi.m3u8?hdnts=exp=1798050804~hmac=34a22f29b0af56e6f24074a7936c242976a34c6434c2e8bf0b5516faa26b2321
 #EXTINF:-1 tvg-id="iNews" tvg-name="iNews" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png" group-title="TV Nasional", iNews
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36
-https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798027190~hmac=d6ef94e249ec5ef3d9be1dcc89b8cac7b57c57e9ee154ce0450d3904c716cfda
+https://poclive.rctiplus.id/inews-sdi.m3u8?hdnts=exp=1798050804~hmac=bc85a4d0e061934cbc102eb349569a35a7f22f456a6a8e2d43fc18971f592dc8
